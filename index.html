@@ -377,6 +377,16 @@ footer a:hover{color:var(--acc);text-decoration:underline}
 .bar-row .lbl{flex-basis:152px}
 @media (max-width:560px){.bar-row .lbl{flex-basis:118px}}
 .chips{-webkit-mask-image:linear-gradient(90deg,#000 calc(100% - 42px),transparent);mask-image:linear-gradient(90deg,#000 calc(100% - 42px),transparent);padding-right:42px}
+
+/* ---------- perbaikan review mobile 390px ---------- */
+.gcard .proj{padding-right:104px}
+@media (max-width:560px){
+  .stat small{font-size:9.5px;letter-spacing:.05em}
+  .controls{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+  .controls .searchwrap{grid-column:1/-1}
+  .controls .fbtn{min-width:0}
+  .controls .fbtn .flabel{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+}
 </style>
 </head>
 <body class="boot">

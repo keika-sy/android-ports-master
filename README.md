@@ -1,34 +1,76 @@
+<div align="center">
+
 # Android Ports — Master Dashboard
 
-Katalog port game native Android dari decompilasi, rekompilasi statik, source port, dan compatibility layer komunitas.
+Katalog port game native Android dari decompilasi, rekompilasi statik,
+source port, dan compatibility layer komunitas.
 
-**1.926 entri · 1.482 game unik · 30 platform asal**
+**1.926 entri · 1.482 game unik · 30 platform asal · 1.902 tautan proyek**
 
-[ Buka Dashboard ](https://keika-sy.github.io/android-ports-master/) · [Data CSV](data/ports.csv) · [Data JSON](data/ports.json) · [Cara Berkontribusi](CONTRIBUTING.md)
+[Buka Dashboard](https://keika-sy.github.io/android-ports-master/) ·
+[Data CSV](data/ports.csv) ·
+[Data JSON](data/ports.json) ·
+[Cara Berkontribusi](CONTRIBUTING.md)
+
+</div>
+
+Awalnya katalog ini cuma satu sheet komunitas r/AndroidNativePorts.
+Sekarang isinya gabungan sheet itu, Ports Vault-nya Fe2rr, dan empat
+ronde hunting sendiri ke GitHub, Reddit, dan web. Setiap ronde didedupe
+terhadap master, jadi satu game bisa punya beberapa proyek port, tapi
+proyek yang sama tidak tercatat dua kali.
+
+Yang masuk katalog hanya engine, APK port, loader, atau alatnya.
+**File game tidak disediakan di sini.** ROM, disc image, file instalasi
+PC, keys, dan aset lain harus dari salinan milikmu sendiri.
 
 ## Dashboard
 
-Dashboard live tersedia di **https://keika-sy.github.io/android-ports-master/**.
+**https://keika-sy.github.io/android-ports-master/**
 
-Di sana kamu bisa:
+- Cari game, proyek, atau platform; filter per platform asal, sumber
+  data, dan kebutuhan file; urut A–Z, Z–A, atau platform.
+- Chip "Baru ronde 4" menampilkan 634 entri hasil hunting terakhir.
+- Favorit tersimpan di perangkat, dan tampilan atau satu entri bisa
+  dibagikan lewat tautan.
+- Grafik platform dan sumber bisa ditekan untuk langsung memfilter.
+- Antarmuka dua bahasa: Bahasa Indonesia dan English (tombol globe,
+  atau tambahkan `?lang=en` pada URL).
 
-- mencari game, proyek, atau platform;
-- memfilter berdasarkan platform asal, sumber data, dan kebutuhan file game;
-- mengurutkan hasil A–Z, Z–A, atau berdasarkan platform;
-- menekan grafik platform/sumber untuk langsung memfilter katalog;
-- membuka tautan proyek dari setiap kartu game;
-- melihat entri terbaru lewat chip "Baru ronde 4", menyimpan favorit di perangkat, dan membagikan tampilan/entri lewat tautan.
+Dashboard-nya satu file `index.html` dengan data tertanam. Tidak ada
+server dan tidak ada proses build; buka file-nya saja sudah jalan.
 
-Dashboard adalah satu file `index.html` dengan data tertanam. Tidak ada server atau proses build yang diperlukan untuk membukanya.
+## Isi katalog
+
+Platform asal terbanyak saat ini:
+
+| Platform | Entri |
+|---|---:|
+| PC / Lainnya | 923 |
+| Nintendo Switch | 253 |
+| Xbox 360 | 142 |
+| Xbox | 67 |
+| Nintendo 64 | 62 |
+| PlayStation | 42 |
+| Game Boy Advance | 41 |
+| PlayStation 2 | 40 |
+| GameCube | 39 |
+| Multi-Game Apps | 34 |
+
+Sisanya tersebar di 20 platform lain, dari NES dan Amiga sampai
+PlayStation Vita dan Nintendo Switch 2. Gelombang terbesar ronde
+terakhir datang dari rekompilasi Xbox 360 dan nx2android, layer native
+Switch-ke-Android yang daftar gamenya tumbuh dari 59 jadi 171.
+
+Soal kebutuhan file: 1.203 entri butuh file game sendiri, 364 butuh
+ROM, 351 tidak butuh file tambahan, dan 8 belum terverifikasi.
 
 ## Data
 
 | File | Isi |
 |---|---|
 | [`data/ports.csv`](data/ports.csv) | Tabel utama katalog |
-| [`data/ports.json`](data/ports.json) | Data yang sama dalam format JSON untuk dipakai ulang |
-
-Kolom katalog:
+| [`data/ports.json`](data/ports.json) | Data yang sama dalam JSON, buat dipakai ulang |
 
 | Kolom | Arti |
 |---|---|
@@ -36,62 +78,60 @@ Kolom katalog:
 | `PLATFORM` | Platform asal game |
 | `PROJECT` | Nama proyek port, engine, loader, atau alat |
 | `URL` | Tautan resmi proyek atau sumber entri |
-| `NEEDS GAME FILES?` | Apakah pengguna harus menyediakan file game sendiri |
+| `NEEDS GAME FILES?` | `Need Game Files`, `Need Rom`, `No`, atau `Belum diketahui` |
 | `CATATAN` | Status, versi, batasan, atau keterangan penting |
 | `SUMBER` | Asal entri dalam katalog |
 
-Jumlah game unik dihitung setelah nama dinormalisasi: huruf kecil, tanda baca dibuang, spasi dirapikan, dan awalan “the” diabaikan.
+Jumlah game unik dihitung setelah nama dinormalisasi: huruf kecil,
+tanda baca dibuang, spasi dirapikan, awalan "the" diabaikan.
 
 ## Sumber data
 
-Katalog ini digabungkan dan didedupe dari beberapa sumber:
+- Sheet komunitas "Android Ports - Game Files" dan sweep awal
+  GitHub/Reddit — 641 entri
+- Ports Vault oleh Fe2rr, termasuk update dan hunting ronde 3–4 —
+  574 entri
+- Hunting ronde 2–4 di GitHub — 512 entri
+- Hunting ronde 4 di Reddit dan web — 146 entri
+- Sheet komunitas Fe2rr dan sheet live — 46 entri
+- PortMaster via Starboard dan kontribusi issue — 7 entri
 
-1. Sheet komunitas “Android Ports - Game Files” — 541 entri
-2. Ports Vault oleh Fe2rr (awal) — 167 entri
-3. Sweep GitHub dan katalog port — 73 entri
-4. Sweep Reddit r/AndroidNativePorts — 27 entri
-5. Hunting ronde 2 (GitHub) — 28 entri
-6. Sheet komunitas live — 1 entri
-7. Sheet live + Ports Vault — 3 entri
-8. Ports Vault (update) — 14 entri
-9. PortMaster via Starboard — 6 entri
-10. Hunting ronde 3 — Ports Vault — 306 entri
-11. Hunting ronde 3 — GitHub — 125 entri
-12. Kontribusi komunitas melalui GitHub issue — 1 entri
-13. Hunting ronde 4 — Ports Vault — 87 entri
-14. Hunting ronde 4 — sheet komunitas Fe2rr — 42 entri
-15. Hunting ronde 4 — GitHub — 359 entri
-16. Hunting ronde 4 — Reddit — 13 entri
-17. Hunting ronde 4 — web/buzz — 133 entri
+Rincian per sumber ada di kolom `SUMBER` dan grafik "Per Sumber" di
+dashboard.
 
 ## Aturan katalog
-
-Entri dalam katalog ini adalah engine, APK port, loader, atau alat buatan komunitas. **File game tidak disediakan di repo ini.** ROM, disc image, file instalasi PC, keys, dan aset game harus berasal dari salinan milik pengguna sendiri.
 
 Jangan mengusulkan atau menautkan:
 
 - unduhan ROM, ISO, NSP/XCI, keys, atau file game bajakan;
 - APK full-game bajakan;
-- tautan yang mengharuskan pengguna mengunduh aset berhak cipta dari pihak ketiga.
+- tautan yang mengharuskan pengguna mengunduh aset berhak cipta dari
+  pihak ketiga.
 
-Sebagian proyek masih eksperimental atau work in progress. Status dan batasan yang diketahui ditulis di kolom `CATATAN`; selalu baca dokumentasi proyek sebelum memasang atau menjalankannya.
+Sebagian proyek masih eksperimental atau work in progress. Status dan
+batasan yang diketahui ditulis di kolom `CATATAN`; baca dokumentasi
+proyeknya sebelum memasang atau menjalankan apa pun.
 
 ## Berkontribusi
 
-Menemukan port Android yang belum ada? Baca [CONTRIBUTING.md](CONTRIBUTING.md), lalu buka issue permintaan port atau kirim pull request.
+Menemukan port Android yang belum ada? Baca
+[CONTRIBUTING.md](CONTRIBUTING.md), lalu buka issue permintaan port
+atau kirim pull request. Usulan yang baik menyertakan judul game,
+platform asal, nama proyek, URL resmi, kebutuhan file game, dan bukti
+bahwa build Android memang tersedia atau sedang dikembangkan.
 
-Permintaan yang baik menyertakan judul game, platform asal, nama proyek, URL resmi, kebutuhan file game, dan bukti bahwa build Android memang tersedia atau sedang dikembangkan.
-
-## Validasi data
-
-Kontributor dan maintainer dapat memeriksa data dengan Python 3 standar:
+Data bisa diperiksa dengan Python 3 standar, tanpa dependensi:
 
 ```bash
 python3 tools/validate_data.py
 ```
 
-Validator memeriksa skema CSV, platform, duplikat game+URL, format URL, dan sinkronisasi CSV–JSON.
+Validator memeriksa skema CSV, platform, duplikat game+URL, format
+URL, dan sinkronisasi CSV–JSON. CI menjalankannya di setiap push dan
+pull request, plus pemeriksaan link mingguan.
 
 ---
 
-Diperbarui: 22 Desember 2026
+<div align="center">
+<sub>Diperbarui 22 Desember 2026 · ronde hunting terakhir: ronde 4</sub>
+</div>

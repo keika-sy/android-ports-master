@@ -11671,5 +11671,14 @@
   "needs": "Need game files",
   "note": "PROJECT ALTERNATIF/UPDATE | Build GitHub, beda dari Zuma Portable",
   "source": "Vault (update)"
+ },
+ {
+  "game": "Sid Meier's SimGolf",
+  "platform": "PC / Lainnya",
+  "project": "OpenSGolf",
+  "url": "https://github.com/crspytopgn/opensgolf",
+  "needs": "No",
+  "note": "Reimplementasi open source Rust (GPL-2.0-or-later), Android 8.0+, touch + controller; file game asli opsional (folder/zip/CD/iso), tanpa itu memakai grafis + suara gratis bawaan",
+  "source": "GitHub issue #1"
  }
 ]

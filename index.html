@@ -387,6 +387,12 @@ footer a:hover{color:var(--acc);text-decoration:underline}
   .controls .fbtn{min-width:0}
   .controls .fbtn .flabel{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
 }
+
+/* ---------- perbaikan verifikasi desktop ---------- */
+.opt .ic{opacity:0}
+.opt.sel .ic{opacity:1}
+#toast{left:auto;right:18px;transform:translateY(8px) scale(.98)}
+#toast.show{transform:translateY(0) scale(1)}
 </style>
 </head>
 <body class="boot">
@@ -478,7 +484,7 @@ try{const ql=new URLSearchParams(location.search).get("lang");const sv=localStor
 const t=k=>I18N[LANG][k];
 const PLAT_EN={"PC / Lainnya":"PC / Other","Belum terklasifikasi":"Unclassified"};
 const dispPlat=p=>LANG==="en"?(PLAT_EN[p]||p):p;
-const dispSrc=s=>LANG==="en"?String(s).replace(/ronde\s*(\d+)/gi,"round $1").replace("Sheet komunitas","Community sheet").replace("Sheet Komunitas","Community sheet").replace("Sweep GitHub/katalog","GitHub/catalog sweep"):s;
+const dispSrc=s=>LANG==="en"?String(s).replace(/ronde\s*(\d+)/gi,"round $1").replace("Sheet komunitas","Community sheet").replace("Sheet Komunitas","Community sheet").replace("Sweep GitHub/katalog","GitHub/catalog sweep").replace("GitHub/katalog","GitHub/catalog"):s;
 function applyStaticLang(){
   document.documentElement.lang=LANG;
   document.querySelectorAll("[data-i18n]").forEach(el=>{el.textContent=t(el.dataset.i18n)});

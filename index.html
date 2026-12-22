@@ -369,6 +369,14 @@ footer a:hover{color:var(--acc);text-decoration:underline}
 .gcard .go .ic{font-size:11px;opacity:.85}
 #toast .ic{color:var(--acc);margin-right:7px}
 #toast.show .ic{animation:toast-icon 300ms var(--ease) both}
+
+/* ---------- perbaikan review browser 22 Des 2026 ---------- */
+.stats{min-height:62px}
+.stat.skel .stat-ic{color:var(--mut)}
+#toast{pointer-events:none;max-width:min(92vw,480px);text-align:center}
+.bar-row .lbl{flex-basis:152px}
+@media (max-width:560px){.bar-row .lbl{flex-basis:118px}}
+.chips{-webkit-mask-image:linear-gradient(90deg,#000 calc(100% - 42px),transparent);mask-image:linear-gradient(90deg,#000 calc(100% - 42px),transparent);padding-right:42px}
 </style>
 </head>
 <body class="boot">
@@ -395,8 +403,8 @@ footer a:hover{color:var(--acc);text-decoration:underline}
   <div class="chips" id="platChips" aria-busy="true"><span class="skel sk-chip" style="width:118px" aria-hidden="true"></span><span class="skel sk-chip" style="width:92px" aria-hidden="true"></span><span class="skel sk-chip" style="width:104px" aria-hidden="true"></span><span class="skel sk-chip" style="width:76px" aria-hidden="true"></span><span class="skel sk-chip" style="width:88px" aria-hidden="true"></span></div>
 </div>
 <div class="panel bars">
-  <div><b><svg class="ic" aria-hidden="true"><use href="#i-layer-group"/></svg><span data-i18n="byPlatform">Per Platform</span> <span class="dim" id="barPlatN"></span></b><div id="barPlat" role="group" aria-label="Filter per platform" style="margin-top:8px" aria-busy="true"><div class="skel sk-bar" aria-hidden="true"></div><div class="skel sk-bar" aria-hidden="true"></div><div class="skel sk-bar" aria-hidden="true"></div><div class="skel sk-bar" aria-hidden="true"></div><div class="skel sk-bar" aria-hidden="true"></div></div></div>
-  <div><b><svg class="ic" aria-hidden="true"><use href="#i-database"/></svg><span data-i18n="bySource">Per Sumber</span> <span class="dim" id="barSrcN"></span></b><div id="barSrc" role="group" aria-label="Filter per sumber" style="margin-top:8px" aria-busy="true"><div class="skel sk-bar" aria-hidden="true"></div><div class="skel sk-bar" aria-hidden="true"></div><div class="skel sk-bar" aria-hidden="true"></div><div class="skel sk-bar" aria-hidden="true"></div><div class="skel sk-bar" aria-hidden="true"></div></div></div>
+  <div><b><svg class="ic" aria-hidden="true"><use href="#i-layer-group"/></svg><span data-i18n="byPlatform">Per Platform</span> <span class="dim" id="barPlatN"></span></b><div id="barPlat" role="group" aria-label="Filter per platform" data-i18n-al="filterByPlatform" style="margin-top:8px" aria-busy="true"><div class="skel sk-bar" aria-hidden="true"></div><div class="skel sk-bar" aria-hidden="true"></div><div class="skel sk-bar" aria-hidden="true"></div><div class="skel sk-bar" aria-hidden="true"></div><div class="skel sk-bar" aria-hidden="true"></div></div></div>
+  <div><b><svg class="ic" aria-hidden="true"><use href="#i-database"/></svg><span data-i18n="bySource">Per Sumber</span> <span class="dim" id="barSrcN"></span></b><div id="barSrc" role="group" aria-label="Filter per sumber" data-i18n-al="filterBySource" style="margin-top:8px" aria-busy="true"><div class="skel sk-bar" aria-hidden="true"></div><div class="skel sk-bar" aria-hidden="true"></div><div class="skel sk-bar" aria-hidden="true"></div><div class="skel sk-bar" aria-hidden="true"></div><div class="skel sk-bar" aria-hidden="true"></div></div></div>
 </div>
 <div class="meta"><span id="count"></span><span class="hint" data-i18n="hint">Klik chip platform / baris chart buat memfilter</span><span class="meta-actions"><button type="button" class="share-btn" id="shareView"><svg class="ic" aria-hidden="true"><use href="#i-share-nodes"/></svg><span data-i18n="shareView">Bagikan tampilan</span></button></span></div>
 <div class="grid intro" id="grid" aria-busy="true"><div class="gcard skel-card" aria-hidden="true"><div class="skel sk-line sk-title"></div><div class="skel sk-line sk-sub"></div><div class="skel sk-line sk-note"></div><div class="skel sk-line sk-note2"></div><div class="skel sk-line sk-badges"></div></div><div class="gcard skel-card" aria-hidden="true"><div class="skel sk-line sk-title"></div><div class="skel sk-line sk-sub"></div><div class="skel sk-line sk-note"></div><div class="skel sk-line sk-note2"></div><div class="skel sk-line sk-badges"></div></div><div class="gcard skel-card" aria-hidden="true"><div class="skel sk-line sk-title"></div><div class="skel sk-line sk-sub"></div><div class="skel sk-line sk-note"></div><div class="skel sk-line sk-note2"></div><div class="skel sk-line sk-badges"></div></div><div class="gcard skel-card" aria-hidden="true"><div class="skel sk-line sk-title"></div><div class="skel sk-line sk-sub"></div><div class="skel sk-line sk-note"></div><div class="skel sk-line sk-note2"></div><div class="skel sk-line sk-badges"></div></div><div class="gcard skel-card" aria-hidden="true"><div class="skel sk-line sk-title"></div><div class="skel sk-line sk-sub"></div><div class="skel sk-line sk-note"></div><div class="skel sk-line sk-note2"></div><div class="skel sk-line sk-badges"></div></div><div class="gcard skel-card" aria-hidden="true"><div class="skel sk-line sk-title"></div><div class="skel sk-line sk-sub"></div><div class="skel sk-line sk-note"></div><div class="skel sk-line sk-note2"></div><div class="skel sk-line sk-badges"></div></div></div>
@@ -434,7 +442,7 @@ emptyFilter:"Tidak ada hasil untuk filter ini. Coba longgarkan atau reset filter
 entryNotFound:"Tautan entri tidak ditemukan",linkCopied:"Tautan disalin",linkCopyFail:"Gagal menyalin tautan",
 favSaved:"Disimpan ke favorit",favDeleted:"Dihapus dari favorit",shareViewTitle:"Android Ports — tampilan katalog",
 foot:"Data: sheet komunitas r/AndroidNativePorts + Ports Vault (Fe2rr) + sweep GitHub + Reddit. Diperbarui 22 Des 2026 • 1.926 entri • 1.482 game unik.",
-langName:"Bahasa Indonesia"},
+langName:"Bahasa Indonesia",filterByPlatform:"Filter per platform",filterBySource:"Filter per sumber"},
 en:{eyebrow:"Community Catalog",sub:"Catalog of native Android game ports — decomp / recomp / source ports. Every port needs your own original game files.",
 statTotal:"Total entries",statShown:"Entries shown",statUnique:"Unique games",statPlatforms:"Origin platforms",statLinked:"With project link",
 searchPh:"Search game / project… (e.g. zelda, nfs, recomp)",searchAl:"Search game or project",clearSearch:"Clear search",close:"Close",
@@ -454,7 +462,7 @@ emptyFilter:"No results for these filters. Try loosening or resetting them.",
 entryNotFound:"Shared entry link not found",linkCopied:"Link copied",linkCopyFail:"Failed to copy link",
 favSaved:"Saved to favorites",favDeleted:"Removed from favorites",shareViewTitle:"Android Ports — catalog view",
 foot:"Data: r/AndroidNativePorts community sheet + Ports Vault (Fe2rr) + GitHub sweep + Reddit. Updated Dec 22, 2026 • 1,926 entries • 1,482 unique games.",
-langName:"English"}};
+langName:"English",filterByPlatform:"Filter by platform",filterBySource:"Filter by source"}};
 let LANG="id";
 try{const ql=new URLSearchParams(location.search).get("lang");const sv=localStorage.getItem("ap-lang");LANG=(ql==="en"||ql==="id")?ql:(sv==="en"?"en":"id")}catch(e){}
 const t=k=>I18N[LANG][k];
@@ -510,8 +518,13 @@ function renderStats(list){
     ["gamepad",new Set(list.map(d=>d._g)).size,t("statUnique")],
     ["layer-group",new Set(list.map(d=>d.platform)).size,t("statPlatforms")],
     ["link",list.filter(d=>d.url.startsWith("http")).length,t("statLinked")]];
-  $("stats").innerHTML=vals.map(x=>`<div class="stat"><span class="stat-ic"><svg class="ic" aria-hidden="true"><use href="#i-${x[0]}"/></svg></span><div><small>${x[2]}</small><b data-v="${x[1]}">${statsAnimated?fmtN(x[1]):"0"}</b></div></div>`).join("");
-  if(!statsAnimated){statsAnimated=true;$("stats").querySelectorAll("b[data-v]").forEach(b=>countUp(b,+b.dataset.v))}
+  const box=$("stats"), cards=box.querySelectorAll(".stat:not(.skel)");
+  if(statsAnimated&&cards.length===4){
+    cards.forEach((c,i)=>{c.querySelector("small").textContent=vals[i][2];c.querySelector("b").textContent=fmtN(vals[i][1])});
+    return;
+  }
+  box.innerHTML=vals.map(x=>`<div class="stat"><span class="stat-ic"><svg class="ic" aria-hidden="true"><use href="#i-${x[0]}"/></svg></span><div><small>${x[2]}</small><b data-v="${x[1]}">${statsAnimated?fmtN(x[1]):"0"}</b></div></div>`).join("");
+  if(!statsAnimated){statsAnimated=true;box.querySelectorAll("b[data-v]").forEach(b=>countUp(b,+b.dataset.v))}
 }
 
 /* ---------- bar charts (upgrade-19) ---------- */
@@ -524,7 +537,7 @@ function renderBars(id,obj,click,colorize){
   const limit=barExpanded[id]?entries.length:12;
   $(id).innerHTML=entries.slice(0,limit).map(([k,v])=>{
     const pct=total?Math.round(v/total*1000)/10:0;
-    return `<button type="button" class="bar-row" data-k="${esc(k)}" aria-pressed="false" title="${esc(k)} — ${fmtN(v)} ${t("entries")} (${pct}%)"${colorize?` style="--bc:${pcol(k)}"`:""}><span class="lbl"><span class="dot"></span><span>${esc(dispSrc(dispPlat(SHORT[k]||k)))}</span></span><span class="bar"><i data-w="${Math.round(v/max*100)}" style="width:0"></i></span><b>${fmtN(v)}</b><span class="pct">${pct}%</span></button>`;
+    return `<button type="button" class="bar-row" data-k="${esc(k)}" aria-pressed="false" title="${esc(dispSrc(dispPlat(k)))} — ${fmtN(v)} ${t("entries")} (${pct}%)"${colorize?` style="--bc:${pcol(k)}"`:""}><span class="lbl"><span class="dot"></span><span>${esc(dispSrc(dispPlat(SHORT[k]||k)))}</span></span><span class="bar"><i data-w="${Math.round(v/max*100)}" style="width:0"></i></span><b>${fmtN(v)}</b><span class="pct">${pct}%</span></button>`;
   }).join("")+(entries.length>12?`<button type="button" class="bar-more"><svg class="ic" aria-hidden="true"><use href="#i-chevron-${barExpanded[id]?"up":"down"}"/></svg>${barExpanded[id]?t("showTop"):t("showAll")(entries.length)}</button>`:"");
   if(click) $(id).querySelectorAll(".bar-row").forEach(r=>r.onclick=()=>click(r.dataset.k));
   const more=$(id).querySelector(".bar-more");
@@ -643,7 +656,7 @@ function showToast(msg){const t=$("toast");t.innerHTML='<svg class="ic" aria-hid
 const DLGS={
  source:{title:()=>t("dlgSource"),btn:"bSource",get:()=>selSource,set:v=>{selSource=v},opts:()=>{const base=baseList("source"),c=cnt(base,"source");return [{v:"",t:`${t("allSources")} (${fmtN(base.length)})`,b:t("allSources")},...uniq("source").sort().map(s=>({v:s,t:`${dispSrc(s)} (${fmtN(c[s]||0)})`,b:dispSrc(s)}))]}},
  needs:{title:()=>t("dlgNeeds"),btn:"bNeeds",get:()=>selNeeds,set:v=>{selNeeds=v},opts:()=>{const base=baseList("needs"),c={rom:0,game:0,no:0,unknown:0};base.forEach(d=>c[d._nc]++);return [{v:"",t:`${t("allNeeds")} (${fmtN(base.length)})`,b:t("allNeeds")},{v:"rom",t:`${t("needRom")} (${fmtN(c.rom)})`,b:t("needRom")},{v:"game",t:`${t("needGame")} (${fmtN(c.game)})`,b:t("needGame")},{v:"no",t:`${t("needNoLong")} (${fmtN(c.no)})`,b:t("needNoLong")},{v:"unknown",t:`${t("needUnknown")} (${fmtN(c.unknown)})`,b:t("needUnknown")}]}},
- lang:{title:()=>t("dlgLang"),btn:"bLang",get:()=>LANG,set:v=>{LANG=v;try{localStorage.setItem("ap-lang",v)}catch(e){}applyStaticLang();renderBarsAll();["source","needs","sort"].forEach(setBtnLabel)},opts:()=>[{v:"id",t:"Bahasa Indonesia",b:"Bahasa Indonesia"},{v:"en",t:"English",b:"English"}]},
+ lang:{title:()=>t("dlgLang"),btn:"bLang",get:()=>LANG,set:v=>{LANG=v;try{localStorage.setItem("ap-lang",v)}catch(e){}applyStaticLang();renderBarsAll();["source","needs","sort"].forEach(setBtnLabel);$("dlgTitle").textContent=t("dlgLang")},opts:()=>[{v:"id",t:"Bahasa Indonesia",b:"Bahasa Indonesia"},{v:"en",t:"English",b:"English"}]},
  sort:{title:()=>t("dlgSort"),btn:"bSort",get:()=>selSort,set:v=>{selSort=v},opts:()=>[{v:"az",t:"A–Z",b:t("sortBy")+": A–Z"},{v:"za",t:"Z–A",b:t("sortBy")+": Z–A"},{v:"plat",t:"Platform",b:t("sortBy")+": Platform"}]},
 };
 let dlgKind=null, lastFocus=null;

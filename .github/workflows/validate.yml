@@ -1,0 +1,61 @@
+name: Validate data
+
+on:
+  push:
+    paths:
+      - "data/**"
+      - "tools/**"
+      - ".github/workflows/validate.yml"
+  pull_request:
+    paths:
+      - "data/**"
+      - "tools/**"
+      - ".github/workflows/validate.yml"
+  schedule:
+    # Senin 03:17 UTC = 10:17 WIB
+    - cron: "17 3 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    name: Validasi CSV dan JSON
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Siapkan Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Validasi data
+        run: python3 tools/validate_data.py
+
+  link-check:
+    name: Cek link mingguan
+    if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Siapkan Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Periksa link katalog
+        run: python3 tools/check_links.py --out link-report.md
+
+      - name: Unggah laporan link
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: link-report
+          path: link-report.md
+          retention-days: 30

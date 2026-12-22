@@ -1,0 +1,118 @@
+name: Usulan port Android
+description: Usulkan game/proyek port Android yang belum ada di katalog
+title: "[Port] "
+labels:
+  - port-request
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Terima kasih! Satu issue untuk satu game/proyek.
+        Katalog ini hanya mencatat engine/APK port/loader. Jangan menautkan ROM, ISO, NSP/XCI, keys, atau file game bajakan.
+
+  - type: input
+    id: game
+    attributes:
+      label: Judul game
+      description: Judul resmi game, tanpa nama proyek.
+      placeholder: Contoh OpenSGolf
+    validations:
+      required: true
+
+  - type: dropdown
+    id: platform
+    attributes:
+      label: Platform asal
+      description: Platform asal game sebelum di-port ke Android.
+      options:
+        - Amiga
+        - Android
+        - Belum terklasifikasi
+        - Feature Phone
+        - Game Boy
+        - Game Boy Advance
+        - Game Boy Color
+        - GameCube
+        - Mega Drive / Genesis
+        - Multi-Game Apps
+        - NES
+        - Nintendo 3DS
+        - Nintendo 64
+        - Nintendo DS
+        - Nintendo Switch
+        - Nintendo Switch 2
+        - Nintendo Wii
+        - Nintendo Wii U
+        - Nvidia Shield
+        - PC / Lainnya
+        - PSP
+        - PlayStation
+        - PlayStation 2
+        - PlayStation 3
+        - PlayStation 4
+        - PlayStation Vita
+        - SNES
+        - Xbox
+        - Xbox 360
+        - iOS
+    validations:
+      required: true
+
+  - type: input
+    id: project
+    attributes:
+      label: Nama proyek
+      description: Nama port, engine, loader, atau alatnya.
+      placeholder: Contoh OpenSGolf
+    validations:
+      required: true
+
+  - type: input
+    id: url
+    attributes:
+      label: URL proyek
+      description: Repo, halaman rilis, atau sumber primer proyek. Bukan tautan ROM/file game.
+      placeholder: https://github.com/owner/repo
+    validations:
+      required: true
+
+  - type: dropdown
+    id: needs
+    attributes:
+      label: Kebutuhan file game
+      description: Apakah pengguna harus menyediakan file dari salinan game miliknya sendiri?
+      options:
+        - Need Game Files
+        - Need Rom
+        - No
+    validations:
+      required: true
+
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Bukti versi Android
+      description: Tautan rilis APK, instruksi build Android, pengumuman pengembang, atau bukti lain yang dapat diperiksa.
+      placeholder: Tulis tautan dan ringkasan buktinya di sini.
+    validations:
+      required: true
+
+  - type: textarea
+    id: notes
+    attributes:
+      label: Catatan status
+      description: Playable/beta/WIP, versi yang didukung, syarat GPU/perangkat, kontrol, dan batasan penting.
+    validations:
+      required: false
+
+  - type: checkboxes
+    id: rules
+    attributes:
+      label: Pemeriksaan sebelum kirim
+      options:
+        - label: Saya sudah mencari game/proyek ini di dashboard dan data/ports.csv.
+          required: true
+        - label: URL di atas adalah proyek/engine/loader, bukan unduhan ROM, ISO, keys, atau file game.
+          required: true
+        - label: Pengguna harus memakai file dari salinan game miliknya sendiri bila proyek membutuhkannya.
+          required: true

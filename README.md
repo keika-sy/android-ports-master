@@ -12,6 +12,8 @@ source port, dan compatibility layer komunitas.
 [Data JSON](data/ports.json) ·
 [Cara Berkontribusi](CONTRIBUTING.md)
 
+**Bahasa Indonesia** · [English](README.en.md)
+
 </div>
 
 Awalnya katalog ini cuma satu sheet komunitas r/AndroidNativePorts.

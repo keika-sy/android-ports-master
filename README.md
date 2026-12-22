@@ -1,11 +1,14 @@
 <div align="center">
 
-# Android Ports — Master Dashboard
+<img src="assets/banner-id.svg" alt="Android Ports — Master Dashboard" width="100%">
 
 Katalog port game native Android dari decompilasi, rekompilasi statik,
 source port, dan compatibility layer komunitas.
 
-**1.926 entri · 1.482 game unik · 30 platform asal · 1.902 tautan proyek**
+[![Dashboard](https://img.shields.io/badge/dashboard-live-ffc900?style=flat-square&labelColor=121922)](https://keika-sy.github.io/android-ports-master/)
+[![Entri](https://img.shields.io/badge/entri-1.926-ffc900?style=flat-square&labelColor=121922)](data/ports.csv)
+[![Game unik](https://img.shields.io/badge/game_unik-1.482-ffc900?style=flat-square&labelColor=121922)](data/ports.json)
+[![Platform](https://img.shields.io/badge/platform-30-ffc900?style=flat-square&labelColor=121922)](#isi-katalog)
 
 [Buka Dashboard](https://keika-sy.github.io/android-ports-master/) ·
 [Data CSV](data/ports.csv) ·

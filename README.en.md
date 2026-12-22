@@ -1,11 +1,14 @@
 <div align="center">
 
-# Android Ports — Master Dashboard
+<img src="assets/banner-en.svg" alt="Android Ports — Master Dashboard" width="100%">
 
 A catalog of native Android game ports from decompilations, static
 recompilations, source ports, and community compatibility layers.
 
-**1,926 entries · 1,482 unique games · 30 origin platforms · 1,902 project links**
+[![Dashboard](https://img.shields.io/badge/dashboard-live-ffc900?style=flat-square&labelColor=121922)](https://keika-sy.github.io/android-ports-master/?lang=en)
+[![Entries](https://img.shields.io/badge/entries-1%2C926-ffc900?style=flat-square&labelColor=121922)](data/ports.csv)
+[![Unique games](https://img.shields.io/badge/unique_games-1%2C482-ffc900?style=flat-square&labelColor=121922)](data/ports.json)
+[![Platforms](https://img.shields.io/badge/platforms-30-ffc900?style=flat-square&labelColor=121922)](#whats-in-the-catalog)
 
 [Open the Dashboard](https://keika-sy.github.io/android-ports-master/?lang=en) ·
 [CSV Data](data/ports.csv) ·

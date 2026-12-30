@@ -11,7 +11,7 @@ recompilations, source ports, and community compatibility layers.
 [![Platforms](https://img.shields.io/badge/platforms-30-ffc900?style=flat-square&labelColor=121922)](#whats-in-the-catalog)
 
 [Open the Dashboard](https://keika-sy.github.io/android-ports-master/?lang=en) ·
-[Vercel Mirror](https://android-ports-master-keikacodemy.vercel.app/?lang=en) ·
+[Vercel Mirror](https://android-ports-master.vercel.app/?lang=en) ·
 [CSV Data](data/ports.csv) ·
 [JSON Data](data/ports.json) ·
 [Contributing](CONTRIBUTING.md)
@@ -34,7 +34,7 @@ files, keys, and other assets must come from your own copies.
 
 **https://keika-sy.github.io/android-ports-master/?lang=en**
 
-Vercel mirror: **https://android-ports-master-keikacodemy.vercel.app/?lang=en**
+Vercel mirror: **https://android-ports-master.vercel.app/?lang=en**
 (same content, auto-deploys on every push to `main`).
 
 - Search games, projects, or platforms; filter by origin platform,

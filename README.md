@@ -11,7 +11,7 @@ source port, dan compatibility layer komunitas.
 [![Platform](https://img.shields.io/badge/platform-30-ffc900?style=flat-square&labelColor=121922)](#isi-katalog)
 
 [Buka Dashboard](https://keika-sy.github.io/android-ports-master/) ·
-[Mirror Vercel](https://android-ports-master-keikacodemy.vercel.app) ·
+[Mirror Vercel](https://android-ports-master.vercel.app) ·
 [Data CSV](data/ports.csv) ·
 [Data JSON](data/ports.json) ·
 [Cara Berkontribusi](CONTRIBUTING.md)
@@ -34,7 +34,7 @@ PC, keys, dan aset lain harus dari salinan milikmu sendiri.
 
 **https://keika-sy.github.io/android-ports-master/**
 
-Mirror di Vercel: **https://android-ports-master-keikacodemy.vercel.app**
+Mirror di Vercel: **https://android-ports-master.vercel.app**
 (isi sama, otomatis deploy tiap push ke `main`).
 
 - Cari game, proyek, atau platform; filter per platform asal, sumber

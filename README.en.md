@@ -59,9 +59,9 @@ Top origin platforms right now:
 
 | Platform | Entries |
 |---|---:|
-| PC / Other | 1,022 |
+| PC / Other | 1,015 |
 | Nintendo Switch | 307 |
-| Xbox 360 | 168 |
+| Xbox 360 | 166 |
 | Xbox | 80 |
 | Nintendo 64 | 66 |
 | GameCube | 59 |
@@ -77,8 +77,8 @@ game list is now 190, and DroidPlay Core — while re-confirming all
 existing data: renamed URLs updated, dead/archived repos marked in
 their notes.
 
-File requirements: 1,363 entries need your own game files, 477 need a
-ROM, 377 need no extra files, and 8 are not yet verified.
+File requirements: 1,362 entries need your own game files, 477 need a
+ROM, 370 need no extra files, and 7 are not yet verified.
 
 ## Data
 
@@ -103,8 +103,8 @@ punctuation removed, whitespace collapsed, leading "the" ignored.
 ## Data sources
 
 - The "Android Ports - Game Files" community sheet and the initial
-  GitHub/Reddit sweeps — 637 entries
-- Fe2rr's Ports Vault, including updates and rounds 3–4 — 573 entries
+  GitHub/Reddit sweeps — 635 entries
+- Fe2rr's Ports Vault, including updates and rounds 3–4 — 566 entries
 - Rounds 2–5 of GitHub hunting — 810 entries
 - Rounds 4–5 on Reddit and the web — 153 entries
 - Fe2rr's community sheet and the live sheet — 45 entries

@@ -594,15 +594,6 @@
   "source": "Ports Vault ronde 3"
  },
  {
-  "game": "Antonblast",
-  "platform": "PC / Lainnya",
-  "project": "Unofficial Port",
-  "url": "https://apkvision.org/games/antonblast-132590/",
-  "needs": "No",
-  "note": "Atesquik • Sumber unduhan komunitas, belum terverifikasi",
-  "source": "Ports Vault"
- },
- {
   "game": "Apollo Justice: Ace Attorney Trilogy",
   "platform": "Nintendo Switch",
   "project": "nx2android",
@@ -7164,15 +7155,6 @@
   "source": "GitHub ronde 5"
  },
  {
-  "game": "Helltaker",
-  "platform": "PC / Lainnya",
-  "project": "Unofficial Port",
-  "url": "https://apkvision.org/games/puzzle/helltaker-91016/",
-  "needs": "No",
-  "note": "- • Sumber unduhan komunitas, belum terverifikasi",
-  "source": "Ports Vault"
- },
- {
   "game": "He-Man: The Most Powerful Game in the Universe",
   "platform": "Android",
   "project": "heman-consolized",
@@ -7530,15 +7512,6 @@
   "url": "https://t.me/vocies61chaos/386",
   "needs": "No",
   "note": "Vocies61",
-  "source": "Ports Vault"
- },
- {
-  "game": "How to Fish",
-  "platform": "PC / Lainnya",
-  "project": "Unofficial Port",
-  "url": "https://apkvision.org/games/action/how-to-fish-134498/",
-  "needs": "No",
-  "note": "- • Sumber unduhan komunitas, belum terverifikasi",
   "source": "Ports Vault"
  },
  {
@@ -8089,24 +8062,6 @@
   "needs": "Need Rom",
   "note": "",
   "source": "Sheet Komunitas"
- },
- {
-  "game": "Kindergarten",
-  "platform": "PC / Lainnya",
-  "project": "Unofficial Port",
-  "url": "https://apkvision.org/games/adventure/kindergarten-105500/",
-  "needs": "No",
-  "note": "patnosD • Sumber unduhan komunitas, belum terverifikasi",
-  "source": "Ports Vault"
- },
- {
-  "game": "Kindergarten 3",
-  "platform": "PC / Lainnya",
-  "project": "Unofficial Port",
-  "url": "https://apkvision.org/games/adventure/kindergarten-3-130052/",
-  "needs": "No",
-  "note": "PatnosD • Sumber unduhan komunitas, belum terverifikasi",
-  "source": "Ports Vault"
  },
  {
   "game": "Kingdom Hearts 358/2 Days",
@@ -13806,15 +13761,6 @@
   "source": "Sheet Komunitas"
  },
  {
-  "game": "Rayman Origins",
-  "platform": "Xbox 360",
-  "project": "Rayman Origins Recompiled",
-  "url": "https://apkvision.org/games/rayman-origins-134823",
-  "needs": "Need Game Files",
-  "note": "Sumber unduhan komunitas, belum terverifikasi",
-  "source": "Sheet Komunitas"
- },
- {
   "game": "Realm of the Mad God",
   "platform": "PC / Lainnya",
   "project": "OpenRotMG-Unity",
@@ -14322,15 +14268,6 @@
   "game": "Risk of Rain",
   "platform": "PC / Lainnya",
   "project": "Unofficial Port",
-  "url": "https://apkvision.org/games/action/risk-of-rain-95014/",
-  "needs": "No",
-  "note": "toncho_ • Sumber unduhan komunitas, belum terverifikasi",
-  "source": "Ports Vault"
- },
- {
-  "game": "Risk of Rain",
-  "platform": "PC / Lainnya",
-  "project": "Unofficial Port",
   "url": "https://t.me/vocies61chaos/407",
   "needs": "No",
   "note": "Versi v2 • update 2026-09-01 • Adapted to 64 bits • di sheet sejak 2026-09-01",
@@ -14416,15 +14353,6 @@
   "needs": "Need Rom",
   "note": "GAME BARU | Recomp, resolusi/FPS lebih tinggi • Dibutuhkan: Need Rom (N64)",
   "source": "Sweep GitHub/katalog"
- },
- {
-  "game": "Rogue Legacy",
-  "platform": "PC / Lainnya",
-  "project": "Unofficial Port",
-  "url": "https://apkvision.org/games/action/rogue-legacy-132670/",
-  "needs": "No",
-  "note": "- • Sumber unduhan komunitas, belum terverifikasi",
-  "source": "Ports Vault"
  },
  {
   "game": "Rollercoaster Tycoon",
@@ -18889,15 +18817,6 @@
   "needs": "Need Rom",
   "note": "Repo dibuat 2026-12-28, ★8. An unofficial native PC (Windows x64) and Android (ARM64) port of Ultraman Nexus (PS2) via static recompilation. Bring your own game files.",
   "source": "GitHub ronde 5"
- },
- {
-  "game": "Ultra Street Fighter IV",
-  "platform": "Xbox 360",
-  "project": "Ultra Street Fighter IV Recomp",
-  "url": "https://apkvision.org/games/action/ultra-street-fighter-iv-134821",
-  "needs": "Belum diketahui",
-  "note": "Sumber unduhan komunitas, belum terverifikasi",
-  "source": "Sheet Komunitas"
  },
  {
   "game": "Uncharted: The Nathan Drake Collection",

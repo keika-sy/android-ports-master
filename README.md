@@ -6,8 +6,8 @@ Katalog port game native Android dari decompilasi, rekompilasi statik,
 source port, dan compatibility layer komunitas.
 
 [![Dashboard](https://img.shields.io/badge/dashboard-live-ffc900?style=flat-square&labelColor=121922)](https://keika-sy.github.io/android-ports-master/)
-[![Entri](https://img.shields.io/badge/entri-2.225-ffc900?style=flat-square&labelColor=121922)](data/ports.csv)
-[![Game unik](https://img.shields.io/badge/game_unik-1.687-ffc900?style=flat-square&labelColor=121922)](data/ports.json)
+[![Entri](https://img.shields.io/badge/entri-2.216-ffc900?style=flat-square&labelColor=121922)](data/ports.csv)
+[![Game unik](https://img.shields.io/badge/game_unik-1.680-ffc900?style=flat-square&labelColor=121922)](data/ports.json)
 [![Platform](https://img.shields.io/badge/platform-30-ffc900?style=flat-square&labelColor=121922)](#isi-katalog)
 
 [Buka Dashboard](https://keika-sy.github.io/android-ports-master/) ·
@@ -59,9 +59,9 @@ Platform asal terbanyak saat ini:
 
 | Platform | Entri |
 |---|---:|
-| PC / Lainnya | 1.022 |
+| PC / Lainnya | 1.015 |
 | Nintendo Switch | 307 |
-| Xbox 360 | 168 |
+| Xbox 360 | 166 |
 | Xbox | 80 |
 | Nintendo 64 | 66 |
 | GameCube | 59 |
@@ -77,8 +77,8 @@ yang daftar gamenya kini 190, dan DroidPlay Core — sekaligus
 mengonfirmasi ulang seluruh data lama: URL yang pindah nama
 diperbarui, repo mati/diarsipkan ditandai di catatan.
 
-Soal kebutuhan file: 1.363 entri butuh file game sendiri, 477 butuh
-ROM, 377 tidak butuh file tambahan, dan 8 belum terverifikasi.
+Soal kebutuhan file: 1.362 entri butuh file game sendiri, 477 butuh
+ROM, 370 tidak butuh file tambahan, dan 7 belum terverifikasi.
 
 ## Data
 
@@ -103,9 +103,9 @@ tanda baca dibuang, spasi dirapikan, awalan "the" diabaikan.
 ## Sumber data
 
 - Sheet komunitas "Android Ports - Game Files" dan sweep awal
-  GitHub/Reddit — 637 entri
+  GitHub/Reddit — 635 entri
 - Ports Vault oleh Fe2rr, termasuk update dan hunting ronde 3–4 —
-  573 entri
+  566 entri
 - Hunting ronde 2–5 di GitHub — 810 entri
 - Hunting ronde 4–5 di Reddit dan web — 153 entri
 - Sheet komunitas Fe2rr dan sheet live — 45 entri

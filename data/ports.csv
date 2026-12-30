@@ -65,7 +65,6 @@ Animal Crossing: New Horizons,Nintendo Switch,Project Horizons,https://github.co
 Animal Crossing: New Leaf,Nintendo 3DS,acnl-recomp,https://github.com/VHBC/acnl-recomp,Need Rom,"Static recompiler + build script port ACNL PC/Android (tanpa kode/file game); repo kecil, tahap awal.",GitHub ronde 4
 Another Code: R,Nintendo Wii,another-code-r-port,https://github.com/olivergrosche/another-code-r-port,Need Rom,"Repo dibuat 2026-12-30, ★0. Unofficial native port of Another Code: R (Wii, 2009) for Windows and Android, a static recompilation in Rust. Needs your own copy of the game.",GitHub ronde 5
 Antonball Deluxe,PC / Lainnya,Unofficial Port,https://t.me/vocies61chaos/672,No,Versi 1.0 • update 2026-10-30,Ports Vault ronde 3
-Antonblast,PC / Lainnya,Unofficial Port,https://apkvision.org/games/antonblast-132590/,No,"Atesquik • Sumber unduhan komunitas, belum terverifikasi",Ports Vault
 Apollo Justice: Ace Attorney Trilogy,Nintendo Switch,nx2android,https://github.com/shirai91/nx2android,Need Game Files,"Didukung nx2android (compatibility layer native Switch di Android; dump NSP/XCI + prod.keys sendiri, GPU Adreno/Xclipse) — tercantum di tabel Games README resmi per 2026-12-22 (171 game)",Web ronde 4
 Apotris,Game Boy Advance,Apotris-Android,https://github.com/SanGraphic/Apotris-Android,No,GAME BARU | Block game ala GBA,Sweep GitHub/katalog
 Apricot Native,Nintendo 3DS,Apricot Native,https://github.com/MicheleYin/apricot-native,Need Game Files,Mesin recomp AOT game 3DS ke ARM64 native untuk handheld Android dual-screen (fork Pocket Native); dikembangkan/diuji di AYN Thor.,GitHub ronde 4
@@ -796,7 +795,6 @@ Heart of Darkness,PC / Lainnya,HeartOfDarkness-SDL,https://github.com/MaximLopez
 Hearts of Iron IV,PC / Lainnya,Unofficial Port,https://t.me/com_hoi4_mickey/16,No,Versi 1.1 • update 2026-11-17,Ports Vault ronde 4
 HeavyMach,iOS,HeavyMach,https://github.com/gelb2/HeavyMach,No,Versi new-unit-hotfix-20261109 • update 2026-11-08,Ports Vault ronde 3
 Hello Kitty: Roller Rescue,GameCube,Hello-Kitty-Roller-Rescue-GC-Recomp,https://github.com/thebabyhippo303/Hello-Kitty-Roller-Rescue-GC-Recomp,Need Game Files,Recomp GameCube stack TNRP; deskripsi repo kosong.,GitHub ronde 5
-Helltaker,PC / Lainnya,Unofficial Port,https://apkvision.org/games/puzzle/helltaker-91016/,No,"- • Sumber unduhan komunitas, belum terverifikasi",Ports Vault
 He-Man: The Most Powerful Game in the Universe,Android,heman-consolized,https://github.com/orkosoftware/heman-consolized,No,"Repo dibuat 2026-12-25, ★7. Unofficial Windows and Android port of He-Man: The Most Powerful Game in the Universe, the delisted 2013 mobile game, reworked for controllers. Every move has its own remappable bu",GitHub ronde 5
 Heretic: Shadow of the Serpent Riders,PC / Lainnya,Classic Core Engines,https://github.com/sandstranger/com.mobilerpgpack.phone,Need Game Files,Dibutuhkan: HERETIC.WAD Repo diarsipkan (read-only) per 30 Des 2026.,Sheet Komunitas
 Heretic: Shadow of the Serpent Riders,PC / Lainnya,Delta Touch,https://play.google.com/store/apps/details?id=com.opentouchgaming.deltatouch,Need Game Files,Dibutuhkan: HERETIC.WAD,Sheet Komunitas
@@ -837,7 +835,6 @@ Hotline Miami 2: Wrong Number,PC / Lainnya,Unofficial Port,https://t.me/dalmac_p
 Hotline Miami Redux Redux,PC / Lainnya,Unofficial Port,https://t.me/dalmac_ports/206,No,Dalmac,Ports Vault
 Hot Shot Tennis,PlayStation 2,OpenTennis,https://github.com/FIZL0/opentennis,Need Rom,Versi v1.7.2 • update 2026-11-18,Ports Vault ronde 3
 House of Necrosis,PC / Lainnya,Unofficial Port,https://t.me/vocies61chaos/386,No,Vocies61,Ports Vault
-How to Fish,PC / Lainnya,Unofficial Port,https://apkvision.org/games/action/how-to-fish-134498/,No,"- • Sumber unduhan komunitas, belum terverifikasi",Ports Vault
 Hybrid Heaven,Nintendo 64,Hybrid Heaven Recompiled,https://github.com/ogdanimal/HybridHeaven-Recomp,Need Rom,Dibutuhkan: Need USA Rom,Sheet Komunitas
 Hyper Dragon Ball Z,PC / Lainnya,Unofficial Port,https://www.mediafire.com/file/7lnv12r0dsirjlk/HyperDBZ2.0-ByArgeus.zip/file,No,"Sumber unduhan komunitas, belum terverifikasi",Sheet Komunitas
 Hyper Light Drifter,PC / Lainnya,PortMaster via Starboard,https://portmaster.games/games.html,Need Game Files,PortMaster di Android via Starboard — eksperimental,PortMaster/Starboard
@@ -899,8 +896,6 @@ Ken's Labyrinth,PC / Lainnya,KenLab3d,https://github.com/EXL/KenLab3d,No,GAME BA
 Kerbal Space Program,PC / Lainnya,Unofficial Port,https://t.me/ports1de/109,Need Game Files,"GAME BARU | Via Telegram, belum terverifikasi independen",Vault (update)
 Kid Icarus: Uprising,Nintendo 3DS,Uprising Recompiled,https://github.com/Angle-Brackets/UprisingRecompiled,Need Game Files,"Recomp statis native + Vulkan; APK Beta Android arm64, multiplayer online/local lintas platform.",GitHub ronde 4
 Killzone: Shadowfall,PlayStation 4,Killzone: Shadow Fall — Android,https://github.com/antarusch/killzone-shadow-fall-android,Need Rom,,Sheet Komunitas
-Kindergarten,PC / Lainnya,Unofficial Port,https://apkvision.org/games/adventure/kindergarten-105500/,No,"patnosD • Sumber unduhan komunitas, belum terverifikasi",Ports Vault
-Kindergarten 3,PC / Lainnya,Unofficial Port,https://apkvision.org/games/adventure/kindergarten-3-130052/,No,"PatnosD • Sumber unduhan komunitas, belum terverifikasi",Ports Vault
 Kingdom Hearts 358/2 Days,Nintendo DS,khdays-358-android,https://github.com/sonofskywalker3/khdays-358-android,Need Game Files,Port native Android untuk AYN Thor (dua layar).,GitHub ronde 3
 Kingdom Hearts: Chain of Memories,Game Boy Advance,ReKHCoM,https://github.com/MatyMeatBoy/ReKHCoM,Need Rom,,Sheet Komunitas
 Kingdom Hearts: Chain of Memories HD,PlayStation 3,KHCoM-Recomp-Android-BYOR,https://github.com/laretrocueva/KHCoM-Recomp-Android-BYOR,Need Game Files,Recomp statis KH Chain of Memories HD untuk Android (BYOR) dengan dual-screen (Anbernic RG DS / AYN Thor).,GitHub ronde 4
@@ -1534,7 +1529,6 @@ Rayman Legends,Xbox 360,Legends Recomp,https://github.com/edeegg/Legends-Recomp,
 Rayman Legends,PlayStation Vita,RaymanLegendsPSVitaRecomp,https://github.com/BelmanteGu/RaymanLegendsPSVitaRecomp,Need Rom,"Repo dibuat 2026-12-25, ★1. Static recompilation of Rayman Legends (PS Vita) to native Android arm64 with Vulkan. No game code or assets.",GitHub ronde 5
 Rayman Mini,iOS,Unofficial Port,https://4pda.to/forum/index.php?showtopic=1127599,No,Versi 1.4 • update 2026-10-10,Ports Vault ronde 3
 Rayman Origins,Xbox 360,Origins Recomp,https://github.com/edeegg/origins-recomp,Need Rom,,Sheet Komunitas
-Rayman Origins,Xbox 360,Rayman Origins Recompiled,https://apkvision.org/games/rayman-origins-134823,Need Game Files,"Sumber unduhan komunitas, belum terverifikasi",Sheet Komunitas
 Realm of the Mad God,PC / Lainnya,OpenRotMG-Unity,https://github.com/OlivrrM/OpenRotMG-Unity,No,"Repo dibuat 2026-12-24, ★0. A Unity 5.4.1f1 port of the original OpenRotMG Flash game for Windows, Android and Xbox 360. Play online or solo with optional enhanced graphics and legacy menus.",GitHub ronde 5
 Real Return to Castle Wolfenstein,PC / Lainnya,Alpha Touch,https://opentouchgaming.com/alpha-touch/,Need Game Files,Dibutuhkan: main folder Halaman tidak merespons saat dicek 30 Des 2026.,Sheet Komunitas
 Real Return to Castle Wolfenstein,PC / Lainnya,IdTech4A++,https://github.com/glKarin/com.n0n3m4.diii4a,Need Game Files,Dibutuhkan: main folder,Sheet Komunitas
@@ -1591,7 +1585,6 @@ Rise of the Triad: Dark War,PC / Lainnya,Alpha Touch,https://opentouchgaming.com
 Rise of the Triad: Dark War,PC / Lainnya,ROTT94,https://github.com/h4mu/rott94,Need Game Files,"Dibutuhkan: DARKWAR.RTC, DARKWAR.RTL, DARKWAR.WAD, REMOTE1.RTS, HUNTBGIN.RTL",Sheet Komunitas
 Rise of the Triad: The Hunt Begin,PC / Lainnya,Alpha Touch,https://opentouchgaming.com/alpha-touch/,Need Game Files,"Dibutuhkan: DARKWAR.RTC, DARKWAR.RTL, DARKWAR.WAD, REMOTE1.RTS, HUNTBGIN.RTL Halaman tidak merespons saat dicek 30 Des 2026.",Sheet Komunitas
 Rise of the Triad: The Hunt Begins,PC / Lainnya,Alpha Touch,https://opentouchgaming.com/alpha-touch/,Need Game Files,"Versi 3.1 • update 2026, July • Status sheet: YES • dev Open Touch Gaming Halaman tidak merespons saat dicek 30 Des 2026.",Sheet komunitas ronde 4
-Risk of Rain,PC / Lainnya,Unofficial Port,https://apkvision.org/games/action/risk-of-rain-95014/,No,"toncho_ • Sumber unduhan komunitas, belum terverifikasi",Ports Vault
 Risk of Rain,PC / Lainnya,Unofficial Port,https://t.me/vocies61chaos/407,No,Versi v2 • update 2026-09-01 • Adapted to 64 bits • di sheet sejak 2026-09-01,Ports Vault ronde 4
 Risk of Rain 2,PC / Lainnya,ror2-android-port,https://github.com/danielbuva/ror2-android-port,Need Game Files,WIP | Baru bootstrap/validasi — port native ARM64 masih rencana,GitHub ronde 2
 Risk of Rain Returns,PC / Lainnya,Unofficial Port,https://t.me/vocies61chaos/700,No,Versi 1.1 • update 2026-11-03,Ports Vault ronde 3
@@ -1602,7 +1595,6 @@ Road Rash 64,Nintendo 64,Road-Rash-64-Recompiled,https://github.com/muyrec/Road-
 Road Trip,PlayStation 2,Road Trip Recomp,https://github.com/silentsudin/RoadTripAdventure-recomp,Need Game Files,,Sheet Komunitas
 Robotron 64,Nintendo 64,Robotron64Recompiled,https://github.com/MGZeroes/Robotron64Recompiled,Need Rom,Port native Robotron 64 untuk Windows/Linux/Android (N64: Recompiled).,GitHub ronde 4
 Rocket: Robot on Wheels,Nintendo 64,Rocket-R,https://github.com/ThatGuyMcd/Rocket-R,Need Rom,"GAME BARU | Recomp, resolusi/FPS lebih tinggi • Dibutuhkan: Need Rom (N64)",Sweep GitHub/katalog
-Rogue Legacy,PC / Lainnya,Unofficial Port,https://apkvision.org/games/action/rogue-legacy-132670/,No,"- • Sumber unduhan komunitas, belum terverifikasi",Ports Vault
 Rollercoaster Tycoon,PC / Lainnya,OpenRCT2,https://github.com/OpenRCT2/OpenRCT2,Need Game Files,,Sheet Komunitas
 Rollercoaster Tycoon 2,PC / Lainnya,OpenRCT2,https://github.com/OpenRCT2/OpenRCT2,Need Game Files,,Sheet Komunitas
 ROMANCE OF THE THREE KINGDOMS XIV,Nintendo Switch,nx2android,https://github.com/shirai91/nx2android,Need Game Files,"Didukung nx2android (compatibility layer native Switch di Android; dump NSP/XCI + prod.keys sendiri, GPU Adreno/Xclipse) — tercantum di tabel Games README resmi per 2026-12-22 (171 game)",Web ronde 4
@@ -2099,7 +2091,6 @@ Ultra Kaiju Monster Rancher,Nintendo Switch,nx2android,https://github.com/shirai
 Ultrakill,PC / Lainnya,Ultradroid Legacy,https://discord.gg/XzjtbJVq36,No,Anskils,Ports Vault
 Ultrakill,PC / Lainnya,Ultradroid Legacy,https://t.me/No_Bots_4/1236,No,Versi UltraFA13 • update 2026-11-18 • di sheet sejak 2026-07-01,Ports Vault ronde 4
 Ultraman Nexus,PlayStation 2,UltramanNexus-PS2Recomp,https://github.com/PotatoRecomp/UltramanNexus-PS2Recomp,Need Rom,"Repo dibuat 2026-12-28, ★8. An unofficial native PC (Windows x64) and Android (ARM64) port of Ultraman Nexus (PS2) via static recompilation. Bring your own game files.",GitHub ronde 5
-Ultra Street Fighter IV,Xbox 360,Ultra Street Fighter IV Recomp,https://apkvision.org/games/action/ultra-street-fighter-iv-134821,Belum diketahui,"Sumber unduhan komunitas, belum terverifikasi",Sheet Komunitas
 Uncharted: The Nathan Drake Collection,PlayStation 4,uncharted-android,https://github.com/revvv991/uncharted-android,Need Game Files,"GAME BARU | PS4 di Android via FEXCore + Turnip (GPU Adreno) — jalur translasi, bukan recomp murni; repo aktif 24 Okt 2026",Vault (update)
 UNDEFEATED,PC / Lainnya,undefeated-port,https://github.com/xav12k/undefeated-port,Need Game Files,"Repo dibuat 2026-12-28, ★0. UNDEFEATED Android port by Shadow Xavier (work in progress, no game files)",GitHub ronde 5
 UNDER NIGHT IN-BIRTH II Sys:Celes,Nintendo Switch,nx2android,https://github.com/shirai91/nx2android,Need Game Files,nx2android v0.2.0 · update 1.42 · 60 fps • Butuh NSP/XCI + prod.keys sendiri; GPU Adreno/Xclipse,GitHub ronde 3

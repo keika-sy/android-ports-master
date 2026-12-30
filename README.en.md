@@ -45,8 +45,9 @@ Vercel mirror: **https://android-ports-master.vercel.app/?lang=en**
 - The platform and source charts are clickable filters.
 - Bilingual interface: Bahasa Indonesia and English (globe button, or
   add `?lang=en` to the URL).
-- Visit counter in the footer (Vercel mirror only; counted once per
-  browser session, stored in Vercel Blob via `api/views.js`).
+- Views counter in the footer (counted once per browser session;
+  stored in Vercel Blob via `api/views.js`, and GitHub Pages reads
+  the same count cross-origin).
 
 The dashboard is a single `index.html` file with the data embedded and
 no build step; opening the file is enough. The only server-side part

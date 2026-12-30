@@ -45,8 +45,9 @@ Mirror di Vercel: **https://android-ports-master.vercel.app**
 - Grafik platform dan sumber bisa ditekan untuk langsung memfilter.
 - Antarmuka dua bahasa: Bahasa Indonesia dan English (tombol globe,
   atau tambahkan `?lang=en` pada URL).
-- Penghitung kunjungan di footer (mirror Vercel saja; dihitung sekali
-  per sesi browser, datanya di Vercel Blob lewat `api/views.js`).
+- Penghitung views di footer (dihitung sekali per sesi browser;
+  datanya di Vercel Blob lewat `api/views.js`, GitHub Pages membaca
+  hitungan yang sama lintas origin).
 
 Dashboard-nya satu file `index.html` dengan data tertanam dan tanpa
 proses build; buka file-nya saja sudah jalan. Satu-satunya bagian

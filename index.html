@@ -464,7 +464,7 @@ emptyFilter:"Tidak ada hasil untuk filter ini. Coba longgarkan atau reset filter
 entryNotFound:"Tautan entri tidak ditemukan",linkCopied:"Tautan disalin",linkCopyFail:"Gagal menyalin tautan",
 favSaved:"Disimpan ke favorit",favDeleted:"Dihapus dari favorit",shareViewTitle:"Android Ports — tampilan katalog",
 foot:"Data: sheet komunitas r/AndroidNativePorts + Ports Vault (Fe2rr) + sweep GitHub + Reddit. Diperbarui 22 Des 2026 • 1.926 entri • 1.482 game unik.",
-langName:"Bahasa Indonesia",viewsLabel:"kali dilihat",filterByPlatform:"Filter per platform",filterBySource:"Filter per sumber"},
+langName:"Bahasa Indonesia",viewsLabel:"views",filterByPlatform:"Filter per platform",filterBySource:"Filter per sumber"},
 en:{eyebrow:"Community Catalog",sub:"Catalog of native Android game ports — decomp / recomp / source ports. Every port needs your own original game files.",
 statTotal:"Total entries",statShown:"Entries shown",statUnique:"Unique games",statPlatforms:"Origin platforms",statLinked:"With project link",
 searchPh:"Search game / project… (e.g. zelda, nfs, recomp)",searchAl:"Search game or project",clearSearch:"Clear search",close:"Close",
@@ -810,7 +810,8 @@ applyStaticLang();renderBarsAll();
 parseUrlState();render();
 (async()=>{try{
   const hit=sessionStorage.getItem("ap-viewed")?"":"?hit=1";
-  const r=await fetch("/api/views"+hit,{cache:"no-store"});
+  const base=location.hostname.endsWith("vercel.app")?"":"https://android-ports-master.vercel.app";
+  const r=await fetch(base+"/api/views"+hit,{cache:"no-store"});
   if(!r.ok)return;
   const d=await r.json();
   if(typeof d.views!=="number")return;

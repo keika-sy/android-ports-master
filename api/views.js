@@ -17,6 +17,11 @@ async function readCount() {
 
 export default async function handler(req, res) {
   res.setHeader("Cache-Control", "no-store");
+  // Dashboard yang sama juga hidup di GitHub Pages; izinkan dia
+  // membaca/menambah hitungan yang sama dari origin lain.
+  res.setHeader("Access-Control-Allow-Origin", "*");
+  res.setHeader("Access-Control-Allow-Methods", "GET, OPTIONS");
+  if (req.method === "OPTIONS") return res.status(204).end();
   try {
     let views = await readCount();
     if (req.query && req.query.hit) {

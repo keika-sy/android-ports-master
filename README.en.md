@@ -11,6 +11,7 @@ recompilations, source ports, and community compatibility layers.
 [![Platforms](https://img.shields.io/badge/platforms-30-ffc900?style=flat-square&labelColor=121922)](#whats-in-the-catalog)
 
 [Open the Dashboard](https://keika-sy.github.io/android-ports-master/?lang=en) ·
+[Vercel Mirror](https://android-ports-master-keikacodemy.vercel.app/?lang=en) ·
 [CSV Data](data/ports.csv) ·
 [JSON Data](data/ports.json) ·
 [Contributing](CONTRIBUTING.md)
@@ -33,6 +34,9 @@ files, keys, and other assets must come from your own copies.
 
 **https://keika-sy.github.io/android-ports-master/?lang=en**
 
+Vercel mirror: **https://android-ports-master-keikacodemy.vercel.app/?lang=en**
+(same content, auto-deploys on every push to `main`).
+
 - Search games, projects, or platforms; filter by origin platform,
   data source, and file requirements; sort A–Z, Z–A, or by platform.
 - The "New in round 4" chip shows the 634 entries from the latest hunt.
@@ -41,9 +45,12 @@ files, keys, and other assets must come from your own copies.
 - The platform and source charts are clickable filters.
 - Bilingual interface: Bahasa Indonesia and English (globe button, or
   add `?lang=en` to the URL).
+- Visit counter in the footer (Vercel mirror only; counted once per
+  browser session, stored in Vercel Blob via `api/views.js`).
 
-The dashboard is a single `index.html` file with the data embedded. No
-server and no build step; opening the file is enough.
+The dashboard is a single `index.html` file with the data embedded and
+no build step; opening the file is enough. The only server-side part
+is `api/views.js`, the Vercel visit counter.
 
 ## What's in the catalog
 

@@ -11,6 +11,7 @@ source port, dan compatibility layer komunitas.
 [![Platform](https://img.shields.io/badge/platform-30-ffc900?style=flat-square&labelColor=121922)](#isi-katalog)
 
 [Buka Dashboard](https://keika-sy.github.io/android-ports-master/) ·
+[Mirror Vercel](https://android-ports-master-keikacodemy.vercel.app) ·
 [Data CSV](data/ports.csv) ·
 [Data JSON](data/ports.json) ·
 [Cara Berkontribusi](CONTRIBUTING.md)
@@ -33,6 +34,9 @@ PC, keys, dan aset lain harus dari salinan milikmu sendiri.
 
 **https://keika-sy.github.io/android-ports-master/**
 
+Mirror di Vercel: **https://android-ports-master-keikacodemy.vercel.app**
+(isi sama, otomatis deploy tiap push ke `main`).
+
 - Cari game, proyek, atau platform; filter per platform asal, sumber
   data, dan kebutuhan file; urut A–Z, Z–A, atau platform.
 - Chip "Baru ronde 4" menampilkan 634 entri hasil hunting terakhir.
@@ -41,9 +45,12 @@ PC, keys, dan aset lain harus dari salinan milikmu sendiri.
 - Grafik platform dan sumber bisa ditekan untuk langsung memfilter.
 - Antarmuka dua bahasa: Bahasa Indonesia dan English (tombol globe,
   atau tambahkan `?lang=en` pada URL).
+- Penghitung kunjungan di footer (mirror Vercel saja; dihitung sekali
+  per sesi browser, datanya di Vercel Blob lewat `api/views.js`).
 
-Dashboard-nya satu file `index.html` dengan data tertanam. Tidak ada
-server dan tidak ada proses build; buka file-nya saja sudah jalan.
+Dashboard-nya satu file `index.html` dengan data tertanam dan tanpa
+proses build; buka file-nya saja sudah jalan. Satu-satunya bagian
+server adalah `api/views.js` untuk penghitung kunjungan di Vercel.
 
 ## Isi katalog
 

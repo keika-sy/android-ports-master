@@ -6,8 +6,8 @@ Katalog port game native Android dari decompilasi, rekompilasi statik,
 source port, dan compatibility layer komunitas.
 
 [![Dashboard](https://img.shields.io/badge/dashboard-live-ffc900?style=flat-square&labelColor=121922)](https://keika-sy.github.io/android-ports-master/)
-[![Entri](https://img.shields.io/badge/entri-1.926-ffc900?style=flat-square&labelColor=121922)](data/ports.csv)
-[![Game unik](https://img.shields.io/badge/game_unik-1.482-ffc900?style=flat-square&labelColor=121922)](data/ports.json)
+[![Entri](https://img.shields.io/badge/entri-2.225-ffc900?style=flat-square&labelColor=121922)](data/ports.csv)
+[![Game unik](https://img.shields.io/badge/game_unik-1.687-ffc900?style=flat-square&labelColor=121922)](data/ports.json)
 [![Platform](https://img.shields.io/badge/platform-30-ffc900?style=flat-square&labelColor=121922)](#isi-katalog)
 
 [Buka Dashboard](https://keika-sy.github.io/android-ports-master/) ·
@@ -39,7 +39,7 @@ Mirror di Vercel: **https://android-ports-master.vercel.app**
 
 - Cari game, proyek, atau platform; filter per platform asal, sumber
   data, dan kebutuhan file; urut A–Z, Z–A, atau platform.
-- Chip "Baru ronde 4" menampilkan 634 entri hasil hunting terakhir.
+- Chip "Baru ronde 5" menampilkan 305 entri hasil hunting terakhir.
 - Favorit tersimpan di perangkat, dan tampilan atau satu entri bisa
   dibagikan lewat tautan.
 - Grafik platform dan sumber bisa ditekan untuk langsung memfilter.
@@ -59,24 +59,26 @@ Platform asal terbanyak saat ini:
 
 | Platform | Entri |
 |---|---:|
-| PC / Lainnya | 923 |
-| Nintendo Switch | 253 |
-| Xbox 360 | 142 |
-| Xbox | 67 |
-| Nintendo 64 | 62 |
-| PlayStation | 42 |
+| PC / Lainnya | 1.022 |
+| Nintendo Switch | 307 |
+| Xbox 360 | 168 |
+| Xbox | 80 |
+| Nintendo 64 | 66 |
+| GameCube | 59 |
+| PlayStation 2 | 50 |
+| PlayStation | 47 |
 | Game Boy Advance | 41 |
-| PlayStation 2 | 40 |
-| GameCube | 39 |
-| Multi-Game Apps | 34 |
+| Multi-Game Apps | 36 |
 
-Sisanya tersebar di 20 platform lain, dari NES dan Amiga sampai
-PlayStation Vita dan Nintendo Switch 2. Gelombang terbesar ronde
-terakhir datang dari rekompilasi Xbox 360 dan nx2android, layer native
-Switch-ke-Android yang daftar gamenya tumbuh dari 59 jadi 171.
+Sisanya tersebar di 21 platform lain, dari NES dan Amiga sampai
+PlayStation Vita dan Nintendo Switch 2. Ronde 5 (30 Desember 2026)
+menambah 305 entri — gelombang recomp GameCube/Xbox 360, nx2android
+yang daftar gamenya kini 190, dan DroidPlay Core — sekaligus
+mengonfirmasi ulang seluruh data lama: URL yang pindah nama
+diperbarui, repo mati/diarsipkan ditandai di catatan.
 
-Soal kebutuhan file: 1.203 entri butuh file game sendiri, 364 butuh
-ROM, 351 tidak butuh file tambahan, dan 8 belum terverifikasi.
+Soal kebutuhan file: 1.363 entri butuh file game sendiri, 477 butuh
+ROM, 377 tidak butuh file tambahan, dan 8 belum terverifikasi.
 
 ## Data
 
@@ -101,12 +103,12 @@ tanda baca dibuang, spasi dirapikan, awalan "the" diabaikan.
 ## Sumber data
 
 - Sheet komunitas "Android Ports - Game Files" dan sweep awal
-  GitHub/Reddit — 641 entri
+  GitHub/Reddit — 637 entri
 - Ports Vault oleh Fe2rr, termasuk update dan hunting ronde 3–4 —
-  574 entri
-- Hunting ronde 2–4 di GitHub — 512 entri
-- Hunting ronde 4 di Reddit dan web — 146 entri
-- Sheet komunitas Fe2rr dan sheet live — 46 entri
+  573 entri
+- Hunting ronde 2–5 di GitHub — 810 entri
+- Hunting ronde 4–5 di Reddit dan web — 153 entri
+- Sheet komunitas Fe2rr dan sheet live — 45 entri
 - PortMaster via Starboard dan kontribusi issue — 7 entri
 
 Rincian per sumber ada di kolom `SUMBER` dan grafik "Per Sumber" di
@@ -146,5 +148,5 @@ pull request, plus pemeriksaan link mingguan.
 ---
 
 <div align="center">
-<sub>Diperbarui 22 Desember 2026 · ronde hunting terakhir: ronde 4</sub>
+<sub>Diperbarui 30 Desember 2026 · ronde hunting terakhir: ronde 5</sub>
 </div>

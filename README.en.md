@@ -39,7 +39,7 @@ Vercel mirror: **https://android-ports-master.vercel.app/?lang=en**
 
 - Search games, projects, or platforms; filter by origin platform,
   data source, and file requirements; sort A–Z, Z–A, or by platform.
-- The "New in round 4" chip shows the 634 entries from the latest hunt.
+- The "New in round 5" chip shows the 305 entries from the latest hunt.
 - Favorites are saved on your device, and a view or a single entry can
   be shared by link.
 - The platform and source charts are clickable filters.
@@ -59,24 +59,26 @@ Top origin platforms right now:
 
 | Platform | Entries |
 |---|---:|
-| PC / Other | 923 |
-| Nintendo Switch | 253 |
-| Xbox 360 | 142 |
-| Xbox | 67 |
-| Nintendo 64 | 62 |
-| PlayStation | 42 |
+| PC / Other | 1,022 |
+| Nintendo Switch | 307 |
+| Xbox 360 | 168 |
+| Xbox | 80 |
+| Nintendo 64 | 66 |
+| GameCube | 59 |
+| PlayStation 2 | 50 |
+| PlayStation | 47 |
 | Game Boy Advance | 41 |
-| PlayStation 2 | 40 |
-| GameCube | 39 |
-| Multi-Game Apps | 34 |
+| Multi-Game Apps | 36 |
 
-The rest is spread over 20 more platforms, from NES and Amiga to
-PlayStation Vita and Nintendo Switch 2. The biggest wave in the latest
-round came from Xbox 360 recompilations and nx2android, the
-Switch-to-Android native layer whose game list grew from 59 to 171.
+The rest is spread over 21 more platforms, from NES and Amiga to
+PlayStation Vita and Nintendo Switch 2. Round 5 (December 30, 2026)
+added 305 entries — GameCube/Xbox 360 recomp waves, nx2android whose
+game list is now 190, and DroidPlay Core — while re-confirming all
+existing data: renamed URLs updated, dead/archived repos marked in
+their notes.
 
-File requirements: 1,203 entries need your own game files, 364 need a
-ROM, 351 need no extra files, and 8 are not yet verified.
+File requirements: 1,363 entries need your own game files, 477 need a
+ROM, 377 need no extra files, and 8 are not yet verified.
 
 ## Data
 
@@ -101,11 +103,11 @@ punctuation removed, whitespace collapsed, leading "the" ignored.
 ## Data sources
 
 - The "Android Ports - Game Files" community sheet and the initial
-  GitHub/Reddit sweeps — 641 entries
-- Fe2rr's Ports Vault, including updates and rounds 3–4 — 574 entries
-- Rounds 2–4 of GitHub hunting — 512 entries
-- Round 4 on Reddit and the web — 146 entries
-- Fe2rr's community sheet and the live sheet — 46 entries
+  GitHub/Reddit sweeps — 637 entries
+- Fe2rr's Ports Vault, including updates and rounds 3–4 — 573 entries
+- Rounds 2–5 of GitHub hunting — 810 entries
+- Rounds 4–5 on Reddit and the web — 153 entries
+- Fe2rr's community sheet and the live sheet — 45 entries
 - PortMaster via Starboard and issue contributions — 7 entries
 
 Per-source detail lives in the `SUMBER` column and the dashboard's
@@ -144,5 +146,5 @@ request, plus a weekly link check.
 ---
 
 <div align="center">
-<sub>Updated December 22, 2026 · latest hunting round: round 4</sub>
+<sub>Updated December 30, 2026 · latest hunting round: round 5</sub>
 </div>

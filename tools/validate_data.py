@@ -20,7 +20,7 @@ PLATFORMS = {
     "Multi-Game Apps", "NES", "Nintendo 3DS", "Nintendo 64", "Nintendo DS",
     "Nintendo Switch", "Nintendo Switch 2", "Nintendo Wii", "Nintendo Wii U",
     "Nvidia Shield", "PC / Lainnya", "PSP", "PlayStation", "PlayStation 2",
-    "PlayStation 3", "PlayStation 4", "PlayStation Vita", "SNES", "Xbox",
+    "PlayStation 3", "PlayStation 4", "PlayStation Vita", "Sega Saturn", "SNES", "Xbox",
     "Xbox 360", "iOS",
 }
 NEEDS_CANON = {"Need Game Files", "No", "Need Rom", "Belum diketahui"}
